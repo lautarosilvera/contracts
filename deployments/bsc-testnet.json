@@ -1,0 +1,19 @@
+{
+  "chainId": 97,
+  "rpc": "https://bsc-testnet.publicnode.com",
+  "explorer": "https://testnet.bscscan.com",
+  "admin": "0x984aE172B6761DD0e78B4B33D6704F99983B6e5e",
+  "entryPoint": "0x0000000071727De22E5E9d8BAf0edAc6f37da032",
+  "senderCreator": "0xEFC2c1444eBCC4Db75e7613d20C6a62fF67A167C",
+  "factory": "0x44db53C69356201867B36DCF46d6C925AB012945",
+  "qproof": "0xa8Ce258FBf6B14115fAd9719A860868e207952d5",
+  "token": "0x4c3a82133BB587Ee179060eA9dc0b379639AAF1D",
+  "qentropy": "0xd9A45426266B91Aa23dD20e6c4B012c733e84AF1",
+  "qsim": "0x90946cd651F23638d2AE46C5FFBc195d31bec269",
+  "names": "0x72ea323E26269373aA1d751657429499F5A1d607",
+  "drip": "0xdb872F31454BD17B058272844743B3047EC53DEc",
+  "namePrice": "1000000",
+  "dripAmount": "10000000",
+  "dripFund": "10000000000",
+  "note": "BSC testnet, chain id 97. Confirmed by codesize and totalSupply after broadcast. Precompiles 0x71 and 0x72 still have no code on the public RPC."
+}
